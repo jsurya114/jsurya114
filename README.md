@@ -80,6 +80,26 @@ A remote-first team in Kochi building custom software, cloud infrastructure and 
 
 | Layer | Tools I work with |
 | :--- | :--- |
+| **Cloud & delivery** | AWS (VPC, EC2, RDS, S3, CloudFront, IAM, SSM) · Terraform · Docker · GitHub Actions · Linux · Nginx · Caddy |
+| **Observability & AI** | CloudWatch · Prometheus · Grafana · LLM integrations |
+| **APIs & services** | Node.js · Express · TypeScript |
+| **Data & jobs** | PostgreSQL · MongoDB · Redis · Prisma · BullMQ · SQL |
+| **Interfaces** | React · Next.js · React Native · Tailwind CSS |
+
+## GitHub activity
+
+[![Activity card refresh](https://github.com/jsurya114/jsurya114/actions/workflows/activity.yml/badge.svg)](https://github.com/jsurya114/jsurya114/actions/workflows/activity.yml)
+
+<a href="https://github.com/jsurya114?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <img src="./assets/activity-light.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, commits, pull requests, reviews and public repositories, with a contribution grid. The date of the last refresh is on the card." />
+  </picture>
+</a>
+
+<sub>Redrawn every morning from GitHub's API, public activity only. The date on the card shows the last refresh.</sub>
+
+--- | :--- |
 | **Cloud & IaC** | AWS (VPC, EC2, RDS, S3, CloudFront, IAM, SSM) · Terraform |
 | **Delivery** | Docker · GitHub Actions · Nginx · Caddy · Linux |
 | **Observability** | CloudWatch · Prometheus · Grafana |
