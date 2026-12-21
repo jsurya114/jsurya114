@@ -47,7 +47,7 @@ Terraform modules for the VPC, EC2, private RDS, S3 with CloudFront and GitHub O
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 03 / Dental Buddy
 **Clinic records · Built for a working clinic**
@@ -57,18 +57,6 @@ An EMR for dental clinics with five roles, patients, appointments, case sheets, 
 `React` `Node.js` `MongoDB` `Redux Toolkit`
 
 [Repository ↗](https://github.com/jsurya114/Dental-Buddy)
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / SiliconMotives
-**Engineering studio · For businesses and agencies**
-
-A remote-first team in Kochi building custom software, cloud infrastructure and DevOps for clients. NasaLogistic, Woobe and Dental Buddy are part of its client work.
-
-`Custom software` `Cloud` `DevOps`
-
-[siliconmotives.com ↗](https://siliconmotives.com)
 
 </td>
 </tr>
@@ -93,7 +81,7 @@ A remote-first team in Kochi building custom software, cloud infrastructure and 
 <a href="https://github.com/jsurya114?tab=overview">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <img src="./assets/activity-light.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, commits, pull requests, reviews and public repositories, with a contribution grid. The date of the last refresh is on the card." />
+    <img src="./assets/activity-light.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, commits, pull requests, reviews and public repositories. The date of the last refresh is on the card." />
   </picture>
 </a>
 

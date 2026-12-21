@@ -1,4 +1,4 @@
-"""Draws the GitHub activity card (dark and light) from GitHub's GraphQL API.
+"""Draws the GitHub activity summary card (dark and light) from GitHub's GraphQL API.
 
 Runs in GitHub Actions with the built-in token. Only public data is read.
 If the API call fails, the old cards stay as they are.
@@ -64,7 +64,7 @@ def level(n, peak):
 
 
 def card(m, c):
-    W, H = 1200, 330
+    W, H = 1200, 190
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">',
          f'<title id="t">GitHub activity for {LOGIN}</title>',
          f'<desc id="d">{m["total"]} contributions in the last year, {m["commits"]} commits, {m["prs"]} pull requests, '
@@ -83,17 +83,6 @@ def card(m, c):
         o.append(f'<rect x="{x:.0f}" y="72" width="{tw:.0f}" height="84" rx="12" fill="{c["tile"]}" stroke="{c["line"]}"/>')
         t(f"{x+18:.0f}", 116, f"{v:,}", c["acc"] if i == 0 else c["ink"], 32, 800)
         t(f"{x+18:.0f}", 140, lab, c["mut"], 13)
-    days = m["days"][-371:]
-    peak = sorted(d["contributionCount"] for d in days)[int(len(days) * 0.95)] if days else 1
-    size, gap = 15, 4
-    cols = (len(days) + 6) // 7
-    gx = (W - cols * (size + gap) + gap) / 2
-    first_dow = (datetime.fromisoformat(days[0]["date"]).weekday() + 1) % 7 if days else 0
-    for i, d in enumerate(days):
-        k = i + first_dow
-        x, y = gx + (k // 7) * (size + gap), 180 + (k % 7) * (size + gap)
-        o.append(f'<rect x="{x:.0f}" y="{y}" width="{size}" height="{size}" rx="3" fill="{c["cells"][level(d["contributionCount"], peak)]}">'
-                 f'<title>{d["date"]}: {d["contributionCount"]}</title></rect>')
     o.append("</svg>")
     return "\n".join(o)
 
