@@ -8,14 +8,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jayasoorya-suryadas"><b>LinkedIn ↗</b></a>
   &nbsp; / &nbsp;
-  <a href="https://github.com/jsurya114/nasa">NasaLogistic</a>
+  <a href="https://siliconmotives.com">SiliconMotives ↗</a>
   &nbsp; / &nbsp;
-  <a href="mailto:jayasuryabrocamp@gmail.com">Email me</a>
+  <a href="mailto:jayasuryabrocamp@gmail.com">jayasuryabrocamp@gmail.com</a>
 </p>
 
-I build **cloud infrastructure on AWS and the apps that run on it**. I write networks and servers in Terraform, ship them through GitHub Actions and Docker, and keep an eye on them with CloudWatch, Prometheus and Grafana.
+I take apps from a laptop to a running system on AWS. I draw the network, write it in Terraform, wire up the pipeline that ships it, and set the alarms that tell me when something's off. Then I stay around to keep it healthy.
 
-I work with a senior developer on live client platforms, alongside my own freelance work. I'm looking for **DevOps and cloud engineering roles**, and full stack roles too.
+I build with **[SiliconMotives](https://siliconmotives.com)**, a remote-first engineering studio in Kochi that makes custom software, cloud infrastructure and DevOps for businesses and agencies. The projects below are client work from there. I'm open to **DevOps and cloud engineering roles**, and full stack roles too.
 
 ## Selected work
 
@@ -61,12 +61,14 @@ An EMR for dental clinics with five roles, patients, appointments, case sheets, 
 </td>
 <td width="50%" valign="top">
 
-### 04 / Dharti Agri Rentals
-**Farm equipment rental · Hackathon finale**
+### 04 / SiliconMotives
+**Engineering studio · For businesses and agencies**
 
-A rental system our team built for the Odoo x Make-A-Ton Kochi finale, with an offline mode for operators in the field.
+A remote-first team in Kochi building custom software, cloud infrastructure and DevOps for clients. NasaLogistic, Woobe and Dental Buddy are part of its client work.
 
-`Team build` `Odoo x Make-A-Ton 2026`
+`Custom software` `Cloud` `DevOps`
+
+[siliconmotives.com ↗](https://siliconmotives.com)
 
 </td>
 </tr>
@@ -92,5 +94,5 @@ A rental system our team built for the Odoo x Make-A-Ton Kochi finale, with an o
   Open to DevOps, cloud and full stack roles.<br /><br />
   <a href="https://www.linkedin.com/in/jayasoorya-suryadas"><b>Say hello on LinkedIn ↗</b></a>
   &nbsp; · &nbsp;
-  <a href="mailto:jayasuryabrocamp@gmail.com">Email me</a>
+  <a href="mailto:jayasuryabrocamp@gmail.com">jayasuryabrocamp@gmail.com</a>
 </p>
